@@ -36,6 +36,12 @@ Built-in data issues for cleaning demos: about 1% null `channel`, mixed-case `st
 3. **SQL features:** `PIVOT`, `QUALIFY`, `SELECT DISTINCT * REPLACE`, querying Parquet files and DataFrames in place.
 4. **Summary table** with speedups.
 
+## Sample results
+
+Run on 201k sales rows. DuckDB was faster than pandas on every task, and about 5x faster at loading the Excel file.
+
+![DuckDB vs pandas benchmark results](docs/benchmark-results.jpg)
+
 ## How to read the results
 
 - DuckDB's advantage grows with row count and query complexity (joins, windows, multi-column group-bys). Re-run with 1M orders to see it widen.
